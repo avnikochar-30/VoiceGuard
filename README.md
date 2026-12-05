@@ -103,8 +103,8 @@ voiceguard/
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-cd voiceguard
+git clone https://github.com/avnikochar-30/VoiceGuard.git
+cd VoiceGuard
 ```
 
 ### 2. Create a virtual environment
