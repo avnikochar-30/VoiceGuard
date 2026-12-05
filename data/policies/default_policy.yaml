@@ -1,0 +1,10 @@
+
+policy_version: "1.0"
+
+rules:
+  - policy_id: "PII-001"
+    name: "Agent PII Disclosure"
+    category: "PII_EXPOSURE"
+    severity: "HIGH"
+    applies_to: "agent"
+    description: "Agent must not disclose customer personal information."
