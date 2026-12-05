@@ -3,7 +3,7 @@
 **Candidate Name:** Avni Kochar  
 **Institution & Roll Identifier:** VIT Chennai | 23BAI1495  
 **GitHub Repository Link:** https://github.com/avnikochar-30/VoiceGuard  
-**Target Commit Hash:** [INSERT FINAL FROZEN COMMIT SHA]
+**Target Commit Hash:** 85d1312de25f2e632ced871084a8af20cf677e03
 
 ## 1. Problem Definition
 
