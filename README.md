@@ -18,7 +18,7 @@ VoiceGuard provides an auditable layer that evaluates conversation transcripts a
 - **PII detection:** Pattern-based detection of email addresses, phone numbers, PAN-like identifiers, and Aadhaar-like identifiers.
 - **Policy engine:** YAML-based, versioned policy configuration with validation of required fields, severity, speaker applicability, and unique policy IDs.
 - **Risk scoring:** Severity-weighted confidence scoring with a capped score of 100.
-- **Audit outcomes:** SAFE, FLAGGED, and PROCESSING_FAILED outcomes, with human-review indicators.
+- **Audit outcomes:** SAFE, FLAGGED, REVIEW_REQUIRED, and PROCESSING_FAILED, with human-review indicators.
 - **Customer data observations:** Separates detected customer PII observations from agent-side policy findings.
 - **Idempotent persistence:** Uses input hashes and policy versions to prevent duplicate records for identical audit inputs.
 - **REST API:** FastAPI endpoints for health checks, audit submission, and audit retrieval.
@@ -182,7 +182,7 @@ The risk score is calculated using the maximum weighted finding:
 - Invalid transcript inputs are rejected by schema validation.
 - Every generated finding must contain evidence and a policy reference.
 - Every audit result records its policy version.
-- Identical call inputs under the same policy version are idempotently persisted.
+- Repeated submissions with the same call ID, input content, and policy version are handled idempotently.
 - Processing errors result in PROCESSING_FAILED rather than SAFE.
 - Customer PII observations are kept separate from agent policy violations.
 
